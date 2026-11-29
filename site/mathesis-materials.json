@@ -1,11 +1,11 @@
 {
-  "schema": "mathesis.materials.v1",
-  "work": "mertens-range-two-stable-matching",
-  "version": 3,
-  "repository_url": "https://github.com/mathesis-papers/mertens-range-two-stable-matching",
-  "site_url": "https://papers.trureturing.org/mertens-range-two-stable-matching/",
   "doi": "10.5281/zenodo.24486341",
   "reading": {},
+  "repository_url": "https://github.com/mathesis-papers/mertens-range-two-stable-matching",
+  "schema": "mathesis.materials.v1",
+  "site_url": "https://papers.trureturing.org/mertens-range-two-stable-matching/",
   "slides": [],
-  "visualizations": []
+  "version": 3,
+  "visualizations": [],
+  "work": "mertens-range-two-stable-matching"
 }
