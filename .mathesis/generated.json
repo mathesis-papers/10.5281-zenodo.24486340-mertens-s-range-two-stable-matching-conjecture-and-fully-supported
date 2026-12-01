@@ -21,9 +21,9 @@
   "sha256": {
     "CHANGELOG.md": "d8e54058493353d92e54a82090416379f8858ef515a1b2d7c8270c94b7c61cf0",
     "CITATION.cff": "427b8fead7c056453531a1eadb3f3666bf651a942b82873bc67e72bfe17920e5",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "c1ea18efd085dc4a1aece46407a85fb86586271401f90ad8d49992275a3ea4db",
+    "README.md": "3289dea940578bd83e7f4781bb5f22772128b84d92f53fc148bac1e91e738cb5",
     "formalization/nodes.json": "d51f3e7a1862efe5c1194a90f9facc80d6f6fa7767426faa2a02d18c66ba779c",
     "manuscript/mertens-range-two-stable-matching-v3/MANIFEST.sha256": "a3e46516f192a3a942d3ab8d10e568734f4a608dfbfa0462d63e1a135ec87ed8",
     "manuscript/mertens-range-two-stable-matching-v3/README.md": "bfe223fa54410ac6a576042056d4101be2b5e455841806bc7b52290b93cba6dc",
@@ -36,5 +36,5 @@
     "paper.pdf": "3cd7a4bc681c43459aff25d73668b666f7db3313c43b706b04f7d24a0aa1049b",
     "source.archive": "7749ed2eaceccab2a57359ac71ece73a7a287a2b064edde29ff04793cdc82d4a"
   },
-  "snapshot_identity": "81f58bc3bd1d38c48cc351dd5c18eca92a0872c67f15aa6c401767a655ead1b4"
+  "snapshot_identity": "139b3758203c0715898a3fdde86fe344b2fcd245ea8675523b77e46624e61e29"
 }
